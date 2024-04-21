@@ -12,6 +12,8 @@ I am currently trying to use `plone.rfc822`, i.e. `pip install plone.rfc.822`. I
 
     `import plone.rfc822 as rfc822`
 
+An alternative might have been, [rfc822py3](https://github.com/MarkNenadov/rfc822py3) by Mark Nenadov
+
 
 
 
